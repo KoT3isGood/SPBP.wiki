@@ -32,6 +32,6 @@
 * iPad Air (10.5-inch)
 * iPad Pro (9.7-inch)
 * iPad Air (9.7-inch)
-* iPad Mini (8.3-inch)
+* iPad mini (8.3-inch)
 * iPad (9.7-inch)
 * iPad (10.2-inch)
