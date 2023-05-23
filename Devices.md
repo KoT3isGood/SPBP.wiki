@@ -1,5 +1,5 @@
 ## iPhones
-* iPhone SE (1st generation)
+
 * iPhone SE (2nd generation)
 * iPhone SE (3rd generation)
 * iPhone 6
@@ -25,7 +25,10 @@
 * iPhone 13 Pro
 * iPhone 13 mini
 * iPhone 13 Pro Max
-
+* iPhone 13
+* iPhone 14 Pro
+* iPhone 14 Plus
+* iPhone 14 Pro Max
 ## iPads
 * iPad Pro (11-inch)
 * iPad Pro (10.5-inch)
